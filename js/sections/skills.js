@@ -28,24 +28,24 @@ export function initSkills() {
                 </div>
             </div>
 
-            <div class="skills-grid">
+                       <div class="skills-grid">
 
                 <article class="skill-item">
                     <span class="skill-number">01</span>
                     <h3>PROGRAMMING</h3>
-                    <p>Python <span>/</span> JavaScript</p>
+                    <p>Python <span>/</span> JavaScript <span>/</span> SQL</p>
                 </article>
 
                 <article class="skill-item">
                     <span class="skill-number">02</span>
                     <h3>AI ENGINEERING</h3>
-                    <p>AI Agents <span>/</span> Automation</p>
+                    <p>AI Agents <span>/</span> LangGraph <span>/</span> Multi-LLM <span>/</span> Groq AI <span>/</span> Whisper <span>/</span> Vision AI</p>
                 </article>
 
                 <article class="skill-item">
                     <span class="skill-number">03</span>
                     <h3>BACKEND DEVELOPMENT</h3>
-                    <p>Node.js <span>/</span> APIs <span>/</span> Databases <span>/</span> SQL</p>
+                    <p>FastAPI <span>/</span> REST APIs <span>/</span> Pydantic <span>/</span> Async/Await <span>/</span> Node.js</p>
                 </article>
 
                 <article class="skill-item">
@@ -64,6 +64,24 @@ export function initSkills() {
                     <span class="skill-number">06</span>
                     <h3>PROBLEM SOLVING</h3>
                     <p>Logic <span>/</span> Analysis <span>/</span> Debugging</p>
+                </article>
+
+                <article class="skill-item">
+                    <span class="skill-number">07</span>
+                    <h3>DATABASES</h3>
+                    <p>SQLite <span>/</span> SQLAlchemy <span>/</span> ChromaDB</p>
+                </article>
+
+                <article class="skill-item">
+                    <span class="skill-number">08</span>
+                    <h3>SECURITY</h3>
+                    <p>JWT <span>/</span> Password Hashing <span>/</span> Bandit <span>/</span> Gitleaks</p>
+                </article>
+
+                <article class="skill-item">
+                    <span class="skill-number">09</span>
+                    <h3>TOOLS & AUTOMATION</h3>
+                    <p>Git <span>/</span> GitHub <span>/</span> Docker <span>/</span> Telegram Bot API <span>/</span> WhatsApp</p>
                 </article>
 
             </div>
