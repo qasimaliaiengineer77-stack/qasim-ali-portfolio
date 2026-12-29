@@ -24,10 +24,10 @@ export function initHero() {
                 </div>
 
                 <div class="hero-tech">
-                    <span>HTML5</span>
-                    <span>CSS3</span>
-                    <span>JavaScript</span>
-                    <span>Node.js</span>
+                    <span>Python</span>
+                    <span>FastAPI</span>
+                    <span>LangGraph</span>
+                    <span>Docker</span>
                 </div>
             </div>
 
