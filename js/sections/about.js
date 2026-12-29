@@ -30,9 +30,7 @@
                     </h3>
 
                     <p>
-                        I am a Python Developer and AI Software Engineer
-                        focused on building intelligent, practical and
-                        scalable digital solutions.
+                        I am a Python Developer and AI Software Engineer. I build multi-agent systems, backend APIs and AI assistants using FastAPI, LangGraph and Docker.
                     </p>
 
                     <p>
