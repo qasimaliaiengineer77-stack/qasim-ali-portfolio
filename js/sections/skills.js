@@ -21,10 +21,10 @@ export function initSkills() {
 
                 <div class="skills-title">
                     <h2>
-                        <span>PYTHON</span>
-                        <span>ENGINEERING</span>
-                    </h2>
-                    <p>INTELLIGENT DIGITAL SOLUTIONS</p>
+                       <span>PYTHON & AI</span>
+                      <span>ENGINEERING</span>
+                 </h2>
+                    <p>AI AGENTS · REST APIs · AUTOMATION</p>
                 </div>
             </div>
 
