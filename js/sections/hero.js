@@ -14,8 +14,7 @@ export function initHero() {
                 </h1>
 
                 <p>
-                    I build intelligent AI solutions, Python applications
-                    and autonomous AI agents to solve real-world problems.
+                    I build AI agents, REST APIs and Python applications that solve real-world problems.
                 </p>
 
                 <div class="hero-actions">
